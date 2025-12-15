@@ -1,0 +1,2 @@
+# Ignore all contents inside projects folder, but keep the folder structure
+projects/*
